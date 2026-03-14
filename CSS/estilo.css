@@ -1,0 +1,130 @@
+*{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+header{
+    width: 1500px;
+    height: 130px;
+    background-color: rgb(211, 190, 255);
+    margin: 0 auto;
+    text-align: center;
+ 
+}
+
+header h1{
+    color: aliceblue;
+    font-family: "National Park", sans-serif;
+    font-size: 70px;
+    text-align: center;
+    padding: 20px;
+}
+ 
+header img{
+    margin-left: 680px;
+    margin-top: -1230px;
+    height: 100px;
+}
+
+nav{
+    width: 1500px;
+    height: 100px;
+    background-color: rgb(155, 80, 235);
+    border-bottom: 7px solid rgb(86, 21, 197);
+ 
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+ 
+    overflow: hidden;
+    margin: 0 auto;
+}
+
+nav a{
+    text-decoration: none;
+    font-family: "National Park", sans-serif;
+    transition: .5s;
+    padding: 15px 15px;
+    color: azure;
+    font-size: 14px;
+}
+
+nav a:hover{
+    background-color: rgb(210, 112, 255);
+    transform: scale(1.2);
+    padding: 2px;
+}
+
+section{
+    height: auto;
+    background-color: rgb(244, 241, 251);
+
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.producto{
+    width: 300px;
+    height: 300px;
+    background-color: magenta;
+    margin: 15px;
+    border-radius: 5px;
+
+    position: relative;
+    overflow: hidden;
+}
+
+.producto:first-child{
+border: 3px solid rgb(107, 38, 182);
+}
+
+.info{
+    width: 300px;
+    height: 300px;
+    background-color: rgba(213, 197, 232, 0.804);
+    position: absolute;
+    top: 250px;
+    padding: 15px;
+
+    transition: .5s;
+}
+
+.info:hover{
+    top: 20px;
+    background-color: rgb(208, 186, 233);
+}
+
+h3, h4, h5{
+    margin: 10px;
+    font-family: "National Park", sans-serif;
+    color: rgb(43, 37, 49);
+}
+
+p{
+    font-family: "Figtree", sans-serif;
+    color: rgb(43, 37, 49);
+}
+
+footer{
+    width: 1500px;
+    height: 130px;
+    background-color: rgb(211, 190, 255);
+    margin: 0 auto;
+}
+
+footer img{
+    width: 60px;
+    margin: 0 auto;
+    margin-left: 730px;
+    margin-top: 5px;
+}
+
+h2{
+   color: aliceblue;
+    font-family: "National Park", sans-serif;
+    font-size: 40px;
+    text-align: center;
+    padding: 5px; 
+}
